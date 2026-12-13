@@ -223,7 +223,11 @@
 
 - year: 1992
   comment: ""
-  options: []
+  options:
+    - artist: "Rage Against the Machine"
+      album: "Rage Against the Machine"
+      cover: "https://coverartarchive.org/release-group/1305859b-8937-397f-9c33-39f62eb672fb/front-250"
+      wiki: "https://en.wikipedia.org/wiki/Rage_Against_the_Machine"
 
 - year: 1991
   comment: ""
