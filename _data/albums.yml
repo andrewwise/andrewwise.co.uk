@@ -19,6 +19,10 @@
 - year: 2025
   comment: "At first I was fairly indifferent to Turnstile, until I watched their live performance at Glastonbury 2025. It was the first time I'd seen the energy of hardcore punk show captured on TV (live on the BBC no less!) and from that point on I was sold."
   options:
+    - artist: "Igorrr"
+      album: "AMEN"
+      cover: "https://coverartarchive.org/release-group/f52645a9-5497-4822-8711-9eae52f74c9b/front-250"
+      wiki: "https://en.wikipedia.org/wiki/Amen_(Igorrr_album)"
     - artist: "Turnstile"
       album: "Never Enough"
       cover: "https://coverartarchive.org/release-group/58310aac-65aa-492e-83fb-ec50c58e5a1d/front-250"
@@ -219,7 +223,11 @@
 
 - year: 1992
   comment: ""
-  options: []
+  options:
+    - artist: "Rage Against the Machine"
+      album: "Rage Against the Machine"
+      cover: "https://coverartarchive.org/release-group/1305859b-8937-397f-9c33-39f62eb672fb/front-250"
+      wiki: "https://en.wikipedia.org/wiki/Rage_Against_the_Machine"
 
 - year: 1991
   comment: ""
