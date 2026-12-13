@@ -63,7 +63,11 @@
 
 - year: 2021
   comment: ""
-  options: []
+  options:
+    - artist: "Gojira"
+      album: "Fortitude"
+      cover: "https://coverartarchive.org/release-group/80f680f2-7aeb-4b30-a40b-e6c1e06a010c/front-250"
+      wiki: "https://en.wikipedia.org/wiki/Fortitude_(Gojira_album)"
 
 - year: 2020
   comment: ""
