@@ -35,6 +35,10 @@ gem "http_parser.rb", "~> 0.6.0", :platforms => [:jruby]
 
 gem "webrick", "~> 1.9.1"
 
+# No longer default gems in Ruby 4; Jekyll 4.4.1 and Liquid 4 need them but don't declare them.
+gem "logger"
+gem "bigdecimal"
+
 # Used for jekyll-import
 # gem "hpricot"
 # gem "open_uri_redirections"

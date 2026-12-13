@@ -14,3 +14,9 @@ author:
 plugins:
   - jekyll-sitemap
   - jekyll-feed
+# Silence Sass deprecation warnings (@import, global built-ins) from the jekyll-theme-cayman gem's
+# stylesheets (we have no SCSS of our own). Remove once the theme drops @import.
+sass:
+  silence_deprecations:
+    - import
+    - global-builtin

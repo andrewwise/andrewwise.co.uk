@@ -4,7 +4,7 @@ My personal website built with [Jekyll](https://jekyllrb.com/).
 
 ## Installation
 
-Ruby >2.5 required. Run:
+Ruby 4.0.10 required. Run:
 
 ```
 bundle install
