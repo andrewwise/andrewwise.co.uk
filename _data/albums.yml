@@ -87,7 +87,11 @@
 
 - year: 2018
   comment: ""
-  options: []
+  options:
+    - artist: "Deathmace"
+      album: "Bleeding Frenzy"
+      cover: "https://f4.bcbits.com/img/a1660419943_2.jpg"
+      wiki: "https://www.metal-archives.com/albums/Deathmace/Bleeding_Frenzy/705736"
 
 - year: 2017
   comment: ""
