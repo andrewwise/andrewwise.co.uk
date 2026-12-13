@@ -46,8 +46,8 @@
     - artist: "Billie Kark"
       album: "TZINDA"
       # No cover art: https://coverartarchive.org/release-group/ab36f235-4bd9-4da9-bd38-28688c9e69dc/front-250
-      cover: ""
-      wiki: ""
+      cover: "https://f4.bcbits.com/img/a4289456739_2.jpg"
+      wiki: "https://billiekark.bandcamp.com/album/tzinda"
     - artist: "Voyager"
       album: "Fearless in Love"
       cover: "https://coverartarchive.org/release-group/5bb0a6a3-490b-419d-9427-3b8c314b12b4/front-250"
