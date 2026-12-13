@@ -70,7 +70,7 @@
       wiki: "https://en.wikipedia.org/wiki/Fortitude_(Gojira_album)"
 
 - year: 2020
-  comment: ""
+  comment: "Riding on a bus through the Hungarian countryside listening to this is now a core memory."
   options:
     - artist: "Thy Catafalque"
       album: "Naiv"
@@ -119,11 +119,19 @@
 
 - year: 2013
   comment: ""
-  options: []
+  options:
+    - artist: "Bonobo"
+      album: "The North Borders"
+      cover: "https://coverartarchive.org/release-group/6d2829f3-ced8-4f40-96de-ac30bff212f4/front-250"
+      wiki: "https://en.wikipedia.org/wiki/The_North_Borders"
 
 - year: 2012
   comment: ""
-  options: []
+  options:
+    - artist: "Aesop Rock"
+      album: "Skelethon"
+      cover: "https://coverartarchive.org/release-group/769966a4-c76b-4935-a5c0-74147dcb5b79/front-250"
+      wiki: "https://en.wikipedia.org/wiki/Skelethon"
 
 - year: 2011
   comment: ""
@@ -131,11 +139,23 @@
 
 - year: 2010
   comment: ""
-  options: []
+  options:
+    - artist: "Bonobo"
+      album: "Black Sands"
+      cover: "https://coverartarchive.org/release-group/f382cd44-9195-46ce-9362-dadbe16cefe9/front-250"
+      wiki: "https://en.wikipedia.org/wiki/Black_Sands_(album)"
+    - artist: "65daysofstatic"
+      album: "We Were Exploding Anyway"
+      cover: "https://coverartarchive.org/release-group/885b0f74-f396-4119-bbcd-5279d7c2bc19/front-250"
+      wiki: "https://en.wikipedia.org/wiki/We_Were_Exploding_Anyway"
 
 - year: 2009
   comment: ""
-  options: []
+  options:
+    - artist: "Metric"
+      album: "Fantasies"
+      cover: "https://coverartarchive.org/release-group/0f943236-96e1-4d9d-b35d-4906023fa0e5/front-250"
+      wiki: "https://en.wikipedia.org/wiki/Fantasies_(album)"
 
 - year: 2008
   comment: ""
@@ -151,19 +171,27 @@
 
 - year: 2006
   comment: ""
-  options: []
+  options:
+    - artist: "Placebo"
+      album: "Meds"
+      cover: "https://coverartarchive.org/release-group/90bf604b-bde5-3b45-bfd0-ba775be89986/front-250"
+      wiki: "https://en.wikipedia.org/wiki/Meds_(album)"
 
 - year: 2005
-  comment: ""
-  options: []
-
-- year: 2004
   comment: ""
   options:
     - artist: "The Fall of Troy"
       album: "Doppelgänger"
       cover: "https://coverartarchive.org/release-group/e325bc4c-c164-3b13-8cfa-81bb3d22f786/front-250"
       wiki: "https://en.wikipedia.org/wiki/Doppelg%C3%A4nger_(The_Fall_of_Troy_album)"
+
+- year: 2004
+  comment: ""
+  options:
+    - artist: "65daysofstatic"
+      album: "The Fall of Math"
+      cover: "https://coverartarchive.org/release-group/83a8e08b-801c-37ef-bcb1-e27654f66de8/front-250"
+      wiki: "https://en.wikipedia.org/wiki/The_Fall_of_Math"
 
 - year: 2003
   comment: ""
@@ -172,6 +200,10 @@
       album: "Strays"
       cover: "https://coverartarchive.org/release-group/bccb3052-3941-349e-85db-0ef6a38b2ed7/front-250"
       wiki: "https://en.wikipedia.org/wiki/Strays_(Jane%27s_Addiction_album)"
+    - artist: "Mew"
+      album: "Frengers: Not Quite Friends But Not Quite Strangers"
+      cover: "https://coverartarchive.org/release-group/63828849-e721-3a90-aa2f-ee43226119c5/front-250"
+      wiki: "https://en.wikipedia.org/wiki/Frengers"
 
 - year: 2002
   comment: ""
